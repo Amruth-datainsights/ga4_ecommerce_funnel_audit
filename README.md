@@ -44,3 +44,27 @@ An end-to-end analytics and data-quality audit built on Google Analytics 4 (GA4)
 ├── page1_executive_funnel.png
 ├── page2_retention_qa.png
 └── README.md
+```
+---
+
+## Tools & Workflow
+* **Data Source:** Google Analytics 4 (GA4) E-Commerce Demo / BigQuery Sandbox export
+* **Validation:** Python (`scripts_audit.py`) for automated schema and null checks
+* **Reconciliation:** Microsoft Excel (`qa_reconciliation.xlsx`) for cross-dataset revenue and buyer-count tie-outs
+* **Visualization & Modeling:** Power BI Desktop with DAX measures (`DIVIDE`, filtered `CALCULATE` for repeat-buyer share)
+
+---
+
+## How to Run Locally
+1. **Run the audit script:**
+   ```bash
+   python scripts_audit.py
+   ```
+2. **Review reconciliation:** Open `qa_reconciliation.xlsx` to inspect the `$362,165` revenue tie-out (`$0` variance).
+3. **Explore the dashboard:** Open `ga4_funnel_audit.pbix` in Power BI Desktop and use the **Device Category** slicer on Page 1 to filter funnel conversion stages.
+
+---
+
+**Author:** Amruth Sagar M  
+**GitHub:** [Amruth-datainsights](https://github.com/Amruth-datainsights)
+
