@@ -1,0 +1,4 @@
+buyer_segment,num_buyers,segment_revenue_usd,avg_revenue_per_buyer
+1 - One-time buyer,3644,234123.0,70.69
+2 - Repeat buyer (2 orders),557,77063.0,142.18
+3 - Loyal buyer (3+ orders),218,50979.0,240.47
